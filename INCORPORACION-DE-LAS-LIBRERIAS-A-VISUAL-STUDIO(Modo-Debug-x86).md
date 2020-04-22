@@ -1,3 +1,20 @@
+**PASOS**
+
+**IMPORTANTE:** PARA QUE TODOS ESTOS PASOS FUNCIONEN LA CARPETA "HighScoreLibrary" DEBE ESTAR DENTRO DE LA CARPETA DEL PROYECTO
+
+<a href="https://ibb.co/1RKLqpF"><img src="https://i.ibb.co/Jr2K7bD/Paso-0.png" alt="Paso-0" border="0"></a>
+
+* Paso 1: Crear un proyecto de C++ en Visual Studio y crear el main del proyecto(IMPORTANTE).
+
+* Paso 2: click derecho en el proyecto->propiedades
+
+<a href="https://ibb.co/hX1d0qG"><img src="https://i.ibb.co/s5J17BT/Paso-1.png" alt="Paso-1" border="0"></a>
+
+* Paso 3: Configuro para que modo lo quiero, yo en este caso hare el ejemplo con debug x86 pero de igual forma estos pasos se pueden aplicar para cualquiera de los modos ya sea debug x64 como release x86 como tambien release x64.
+
+<a href="https://ibb.co/KG6qWg0"><img src="https://i.ibb.co/xshj6bC/Paso-2.png" alt="Paso-2" border="0"></a>
+
+* Paso 4: Voy a C/C++ -> General-> Directorios de inclucion adicionales le doy a la flechita y preciono en editar.
 a continuacion se me abrira una nueva ventana que veremos en el paso 5.
 
 <a href="https://ibb.co/c3BSHqc"><img src="https://i.ibb.co/Syj48SX/Paso-3.png" alt="Paso-3" border="0"></a><br /><a target='_blank' href='https://es.imgbb.com/'>
