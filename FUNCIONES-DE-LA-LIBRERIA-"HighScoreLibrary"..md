@@ -15,7 +15,7 @@ Esta función recibe el puntaje del jugador y su nombre insertara estos datos en
 
 Cuando la lista este en su tamaño maximo y se llame a esta función, Esta eliminara el NodeScore con puntaje mas chico, Ya sea el recién ingresado o un NodeScore que ya estaba en la lista.
 
-** int GetSizeListHighScore(); **
+**int GetSizeListHighScore();**
 
 Retorna el tamaño maximo que puede tener la lista (No retorna el tamaño actual de la lista).
 
