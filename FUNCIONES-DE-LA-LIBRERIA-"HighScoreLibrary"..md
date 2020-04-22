@@ -7,7 +7,7 @@ y al ser creada se crea una lista con tamaño pre definido de 15 elementos (el s
 
 El segundo parámetro es un entero que representa el tamaño de la lista de tipo "NodeScore" a crear. Para que este valor sea tomado en cuenta y crear una lista de tamaño y elementos personalizados desde el principio el parametro _defaultList debe ser false.
 
-**int InsertScore(int score, string name); **
+**int InsertScore(int score, string name);**
 
 Esta funcion siempre retornara 0.
 
@@ -31,11 +31,11 @@ de la lista.
 
 ADVERTENCIA: Llamar a esta funcion y ingresar un subindice que no coincida con ningun sub indice de la lista ocasionara un fatal error. ya que esta función retorna un puntero al NodeScore.
 
-** void ClearListHighScore()**
+**void ClearListHighScore()**
 
 Elimina todos los elementos de la lista del HighScore.
 
-** ~HighScore() **
+**~HighScore()**
 
 Destructor de la clase recuerde que esta libreria se maneja con objetos asique no se olvide de llamar a su delete correspondiente ;) 
 
